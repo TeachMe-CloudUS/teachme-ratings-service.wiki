@@ -27,18 +27,18 @@ Con estas funcionalidades, TeachMe se posiciona como una solución educativa int
 TeachMe es una plataforma online que busca facilitar el acceso a la educación de una forma sencilla y práctica, ayudando a los usuarios a aprender nuevas habilidades y mejorar profesionalmente. Con un diseño pensado para ser fácil de usar, ofrece una variedad de herramientas que hacen que el proceso de aprendizaje sea más accesible y atractivo.
 **Funcionalidades principales**
 * **1. Gestión de Usuarios**
-* Registro y Login: Los usuarios pueden crear una cuenta rápidamente usando su correo o redes sociales. Una vez registrados, pueden iniciar sesión y acceder a todo su contenido.
+Registro y Login: Los usuarios pueden crear una cuenta rápidamente usando su correo o redes sociales. Una vez registrados, pueden iniciar sesión y acceder a todo su contenido.
 * **2. Perfil Personalizado**
-* Perfil de Usuario: Cada usuario tiene su propio espacio donde puede ver los cursos que está haciendo, los que ha completado y los certificados que ha conseguido. 
+Perfil de Usuario: Cada usuario tiene su propio espacio donde puede ver los cursos que está haciendo, los que ha completado y los certificados que ha conseguido. 
 * **3. Catálogo de Cursos**
-* Cada curso tiene una descripción detallada, como los temas que se verán, los requisitos previos y quién lo enseña.
+Cada curso tiene una descripción detallada, como los temas que se verán, los requisitos previos y quién lo enseña.
 * **4. Aprendizaje Colaborativo**
-* Foros y Comentarios: Cada curso tiene un foro donde los estudiantes pueden preguntar dudas, compartir ideas o hablar con los instructores. Es una buena manera de aprender con otros.
+Foros y Comentarios: Cada curso tiene un foro donde los estudiantes pueden preguntar dudas, compartir ideas o hablar con los instructores. Es una buena manera de aprender con otros.
 * Notificaciones: El sistema envía avisos para que no te pierdas nada, como actualizaciones o mensajes relacionados con tus cursos.
 * **5. Certificación**
-* Cuando terminas un curso, recibes un certificado digital que puedes descargar y compartir, ideal para mejorar tu CV o perfil profesional.
+Cuando terminas un curso, recibes un certificado digital que puedes descargar y compartir, ideal para mejorar tu CV o perfil profesional.
 * **6. Opiniones y Recomendaciones**
-* Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
+Valoraciones de Cursos: Los usuarios pueden puntuar y dejar comentarios sobre los cursos que han hecho, ayudando a otros a decidir cuáles son los mejores.
 **Usabilidad y Diseño**
 TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La interfaz es intuitiva, con menús claros y opciones fáciles de entender. Además, se adapta perfectamente a cualquier dispositivo, ya sea un ordenador, una tablet o un móvil.
 
