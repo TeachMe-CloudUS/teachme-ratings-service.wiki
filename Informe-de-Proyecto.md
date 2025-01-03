@@ -25,7 +25,9 @@ Con estas funcionalidades, TeachMe se posiciona como una solución educativa int
 ## 2. Descripción de la aplicación
 ### 2.1 Descripción general
 TeachMe es una plataforma online que busca facilitar el acceso a la educación de una forma sencilla y práctica, ayudando a los usuarios a aprender nuevas habilidades y mejorar profesionalmente. Con un diseño pensado para ser fácil de usar, ofrece una variedad de herramientas que hacen que el proceso de aprendizaje sea más accesible y atractivo.
+
 **Funcionalidades principales**
+
 * **1. Gestión de Usuarios**
 Registro y Login: Los usuarios pueden crear una cuenta rápidamente usando su correo o redes sociales. Una vez registrados, pueden iniciar sesión y acceder a todo su contenido.
 * **2. Perfil Personalizado**
@@ -34,7 +36,7 @@ Perfil de Usuario: Cada usuario tiene su propio espacio donde puede ver los curs
 Cada curso tiene una descripción detallada, como los temas que se verán, los requisitos previos y quién lo enseña.
 * **4. Aprendizaje Colaborativo**
 Foros y Comentarios: Cada curso tiene un foro donde los estudiantes pueden preguntar dudas, compartir ideas o hablar con los instructores. Es una buena manera de aprender con otros.
-* Notificaciones: El sistema envía avisos para que no te pierdas nada, como actualizaciones o mensajes relacionados con tus cursos.
+Notificaciones: El sistema envía avisos para que no te pierdas nada, como actualizaciones o mensajes relacionados con tus cursos.
 * **5. Certificación**
 Cuando terminas un curso, recibes un certificado digital que puedes descargar y compartir, ideal para mejorar tu CV o perfil profesional.
 * **6. Opiniones y Recomendaciones**
@@ -45,10 +47,12 @@ TeachMe está diseñada para que cualquiera pueda usarla sin complicaciones. La 
 
 
 **Público Objetivo**
+
 TeachMe está pensada para:
-**Estudiantes**: Personas que quieren aprender algo nuevo para mejorar en sus estudios o en la vida en general.
-**Profesionales**: Gente que busca mejorar sus habilidades para encontrar un mejor trabajo o crecer en su carrera.
-**Empresas**: Equipos que necesitan formar a sus empleados de una forma práctica y efectiva.
+
+* **Estudiantes**: Personas que quieren aprender algo nuevo para mejorar en sus estudios o en la vida en general.
+* **Profesionales**: Gente que busca mejorar sus habilidades para encontrar un mejor trabajo o crecer en su carrera.
+* **Empresas**: Equipos que necesitan formar a sus empleados de una forma práctica y efectiva.
 
 ### 2.2 Arquitectura
 La app está construida con una arquitectura de microservicios. Este es un estilo de diseño de software que estructura una aplicación como un conjunto de servicios pequeños, autónomos e independientes, que se comunican entre sí a través de APIs. Cada microservicio está enfocado en una función específica y puede ser desarrollado, desplegado y escalado de manera independiente.
