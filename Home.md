@@ -123,5 +123,5 @@ Para completar este punto se ha utilizado la API de Swagger desde el backend. Pu
 
 En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
 
-<img width="680" alt="image" src="https://github.com/user-attachments/assets/6e2756d1-31a8-4a5c-9e45-80e104d9c48f" />
+<img width="730" alt="image" src="https://github.com/user-attachments/assets/6e2756d1-31a8-4a5c-9e45-80e104d9c48f" />
 
