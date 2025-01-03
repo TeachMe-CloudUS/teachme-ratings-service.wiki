@@ -113,7 +113,8 @@ Se encuentran en las clases:
 
 Como se puede ver en la figura adjunta, las pruebas realizadas con la librería JaCoCo han medido satisfactoriamente la cobertura de las clases.
 
-![image7](https://github.com/user-attachments/assets/9f84736d-8411-4bf3-93a4-ac622042e912)
+<img width="234" alt="image" src="https://github.com/user-attachments/assets/a2265be2-4452-43e2-a3fc-fb2e993b8fe7" />
+
 
 #### Swagger
 Para completar este punto se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `\src\main\java\com\mongodb\starter\configuration.OpenApiConfiguration.java`. Además, para que registre las diferentes APIs, se añade al `ratingController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
