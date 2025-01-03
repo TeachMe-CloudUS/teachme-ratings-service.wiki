@@ -43,7 +43,7 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
 6. **Persistencia**:
    - Se ha utilizado MongoDB Atlas como base de datos no SQL.
 
-<img width="801" alt="image" src="https://github.com/user-attachments/assets/36ea9159-869c-4490-b4bd-3feaf5824156" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/36ea9159-869c-4490-b4bd-3feaf5824156" />
 
 7. **Validación de datos**:
    - Para validarse los datos se ha creado una clase `\src\main\java\com\mongodb\starter\rating\RatingValidator.java`, donde se define un método validate(Object obj, Errors errors) que comprueba que un rating sea válido. Así mismo, se ponen a prueba todas las casuísticas en el `\src\test\java\com\mongodb\starter\rating\RatingValidatorTest.java`
@@ -53,7 +53,7 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
    - El código se gestiona en el repositorio GitHub: `TeachMe-CloudUS/teachme-ratings-service`, con una estructura de ramas basada en GitFlow  (main, hotfix, release, develop y feat).
    - Se utiliza **GitHub Actions** para integración continua, configurado en `.github/workflows` con los archivos `run-on-master.yml` y `codacy.yml`.
 
-![image2](https://github.com/user-attachments/assets/46736e18-a92e-4423-a9cd-89b570693320)
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/46736e18-a92e-4423-a9cd-89b570693320" />
 
 
 9. **Imagen Docker del proyecto**:
@@ -79,11 +79,11 @@ donde se definen diferentes métodos para testear el funcionamiento de las clase
 #### Frontend con rutas y navegación
 En el proyecto de frontend `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `courses/:id/ratings` que te redirige al listado de todos los ratings de un curso.
 
-![image3](https://github.com/user-attachments/assets/e89788a3-7952-45a0-8d63-d442863e0a57)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e89788a3-7952-45a0-8d63-d442863e0a57" />
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
-![image4](https://github.com/user-attachments/assets/9208715e-a3de-4e72-919b-759cd779ac22)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/9208715e-a3de-4e72-919b-759cd779ac22" />
 
 #### Pruebas de interfaz de usuario
 Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Rating.test.ts`.
@@ -113,7 +113,7 @@ Se encuentran en las clases:
 
 Como se puede ver en la figura adjunta, las pruebas realizadas con la librería JaCoCo han medido satisfactoriamente la cobertura de las clases.
 
-<img width="234" alt="image" src="https://github.com/user-attachments/assets/a2265be2-4452-43e2-a3fc-fb2e993b8fe7" />
+<img width="434" alt="image" src="https://github.com/user-attachments/assets/a2265be2-4452-43e2-a3fc-fb2e993b8fe7" />
 
 
 #### Swagger
