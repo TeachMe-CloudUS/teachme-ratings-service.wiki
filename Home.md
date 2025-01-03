@@ -1,6 +1,6 @@
-# 3.5. Rating-service
+# Rating-service
 
-## 3.5.1 Descripción
+## Descripción
 El microservicio de Rating se encarga de gestionar las valoraciones que los usuarios pueden dejar sobre los cursos que han completado en la plataforma. Su principal función es permitir a los usuarios calificar los cursos con una puntuación y añadir un comentario. Estos datos son utilizados para generar un promedio de valoración para cada curso, lo cual ayuda a otros usuarios a tomar decisiones informadas al elegir qué curso realizar.
 
 El Rating-service incluye las siguientes funcionalidades:
@@ -13,7 +13,7 @@ El Rating-service incluye las siguientes funcionalidades:
 
 El microservicio se conecta con otros módulos de la aplicación mediante un sistema de comunicación síncrono mediante consultas de API REST y está diseñado para integrarse en la arquitectura general de TeachMe, contribuyendo a la experiencia del usuario al proporcionar información relevante y confiable sobre la calidad de los cursos.
 
-## 3.5.2 Nivel de acabado y evidencias
+## Nivel de acabado y evidencias
 
 El nivel de acabado del Rating-service está dirigido al nivel de hasta 9 puntos, ya que se han desarrollado tanto las funcionalidades básicas como las características avanzadas definidas en los requisitos del proyecto.
 
