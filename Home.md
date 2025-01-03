@@ -85,7 +85,7 @@ Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9208715e-a3de-4e72-919b-759cd779ac22" />
 
-![image](https://github.com/user-attachments/assets/79dba46c-c5b4-4a81-a3d4-cc6b2f3b0e38)
+<img width="180" alt="image" src="https://github.com/user-attachments/assets/79dba46c-c5b4-4a81-a3d4-cc6b2f3b0e38" />
 
 #### Pruebas de interfaz de usuario
 Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Rating.test.ts`.
