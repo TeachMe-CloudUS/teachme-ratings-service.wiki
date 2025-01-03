@@ -94,6 +94,8 @@ Las pruebas de interfaz de usuario se han realizado mediante la herramienta Sele
 Se ha implementado para la API externa un botón cuya funcionalidad es realizar un post en LinkedIn. Para ello, se obtiene la descripción de la review y se realiza un fetch a la api de openai. De esta manera, se pide a ChatGPT elaborar un post para LinkedIn y lo setea en la publicación.
 
 ![image6](https://github.com/user-attachments/assets/b229e4f9-7c81-44f5-9421-c955be3d3fe9)
+<img width="556" alt="image" src="https://github.com/user-attachments/assets/a03dd6a0-b9c3-40c1-88dc-b5b12fe62ef7" />
+
 
 #### Implementar circuit breaker
 Se ha implementado Circuit breaker con la biblioteca Resilience4j en la clase `\src\main\java\com\mongodb\starter\rating\RatingController.java`, concretamente en el método `create()`. En este, se realiza una llamada a la API de students, bloqueando las llamadas y evitando sobrecargar el servicio en caso de fallos repetidos.
