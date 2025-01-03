@@ -42,6 +42,7 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
 
 6. **Persistencia**:
    - Se ha utilizado MongoDB Atlas como base de datos no SQL.
+![image1](https://github.com/user-attachments/assets/37f37f15-23e9-4bb5-8191-aa6b72fbf803)
 
 7. **Validación de datos**:
    - Para validarse los datos se ha creado una clase `\src\main\java\com\mongodb\starter\rating\RatingValidator.java`, donde se define un método validate(Object obj, Errors errors) que comprueba que un rating sea válido. Así mismo, se ponen a prueba todas las casuísticas en el `\src\test\java\com\mongodb\starter\rating\RatingValidatorTest.java`
@@ -50,6 +51,8 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
 8. **Gestión del código fuente e integración continua**:
    - El código se gestiona en el repositorio GitHub: `TeachMe-CloudUS/teachme-ratings-service`, con una estructura de ramas basada en GitFlow  (main, hotfix, release, develop y feat).
    - Se utiliza **GitHub Actions** para integración continua, configurado en `.github/workflows` con los archivos `run-on-master.yml` y `codacy.yml`.
+![image2](https://github.com/user-attachments/assets/c06145a8-b8c7-46ab-91cd-173538e089cb)
+
 
 9. **Imagen Docker del proyecto**:
    - Se puede encontrar un archivo Dockerfile en la raíz del proyecto. Este es un archivo de texto con un conjunto de instrucciones que Docker utiliza para construir una imagen.
@@ -73,14 +76,18 @@ donde se definen diferentes métodos para testear el funcionamiento de las clase
 ### Características avanzadas y evidencias:
 #### Frontend con rutas y navegación
 En el proyecto de frontend `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `courses/:id/ratings` que te redirige al listado de todos los ratings de un curso.
+![image3](https://github.com/user-attachments/assets/d3c24914-c598-4c1a-ae75-b5c0abba3ab2)
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
+![image4](https://github.com/user-attachments/assets/4206d188-286e-4b71-917f-f2a2b317be88)
 
 #### Pruebas de interfaz de usuario
 Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Rating.test.ts`.
+![image5](https://github.com/user-attachments/assets/c67bb990-e41e-4398-a8e4-02d6fd1e84f5)
 
 #### Consumir API externa
 Se ha implementado para la API externa un botón cuya funcionalidad es realizar un post en LinkedIn. Para ello, se obtiene la descripción de la review y se realiza un fetch a la api de openai. De esta manera, se pide a ChatGPT elaborar un post para LinkedIn y lo setea en la publicación.
+![image6](https://github.com/user-attachments/assets/93d7d271-7520-43be-a280-e8eb0512d981)
 
 #### Implementar circuit breaker
 Se ha implementado Circuit breaker con la biblioteca Resilience4j en la clase `\src\main\java\com\mongodb\starter\rating\RatingController.java`, concretamente en el método `create()`. En este, se realiza una llamada a la API de students, bloqueando las llamadas y evitando sobrecargar el servicio en caso de fallos repetidos.
@@ -97,9 +104,11 @@ Se encuentran en las clases:
 - `\src\test\java\com\mongodb\starter\RatingValidatorsTest.java`
 
 Como se puede ver en la figura adjunta, las pruebas realizadas con la librería JaCoCo han medido satisfactoriamente la cobertura de las clases.
+![image7](https://github.com/user-attachments/assets/9f84736d-8411-4bf3-93a4-ac622042e912)
 
 #### Swagger
 Para completar este punto se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `\src\main\java\com\mongodb\starter\configuration.OpenApiConfiguration.java`. Además, para que registre las diferentes APIs, se añade al `ratingController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
 
 En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
+![image8](https://github.com/user-attachments/assets/2e34777f-cff6-4480-91af-35c53f5dc4e8)
 
