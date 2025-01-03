@@ -43,7 +43,7 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
 6. **Persistencia**:
    - Se ha utilizado MongoDB Atlas como base de datos no SQL.
 
-![image1](https://github.com/user-attachments/assets/37f37f15-23e9-4bb5-8191-aa6b72fbf803)
+<img width="801" alt="image" src="https://github.com/user-attachments/assets/36ea9159-869c-4490-b4bd-3feaf5824156" />
 
 7. **Validación de datos**:
    - Para validarse los datos se ha creado una clase `\src\main\java\com\mongodb\starter\rating\RatingValidator.java`, donde se define un método validate(Object obj, Errors errors) que comprueba que un rating sea válido. Así mismo, se ponen a prueba todas las casuísticas en el `\src\test\java\com\mongodb\starter\rating\RatingValidatorTest.java`
