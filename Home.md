@@ -53,7 +53,7 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
    - El código se gestiona en el repositorio GitHub: `TeachMe-CloudUS/teachme-ratings-service`, con una estructura de ramas basada en GitFlow  (main, hotfix, release, develop y feat).
    - Se utiliza **GitHub Actions** para integración continua, configurado en `.github/workflows` con los archivos `run-on-master.yml` y `codacy.yml`.
 
-![image2](https://github.com/user-attachments/assets/c06145a8-b8c7-46ab-91cd-173538e089cb)
+![image2](https://github.com/user-attachments/assets/46736e18-a92e-4423-a9cd-89b570693320)
 
 
 9. **Imagen Docker del proyecto**:
