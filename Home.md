@@ -88,7 +88,7 @@ Así mismo, a través de courses existe un botón que redirige a dicho listado.
 #### Pruebas de interfaz de usuario
 Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Rating.test.ts`.
 
-![image5](https://github.com/user-attachments/assets/c67bb990-e41e-4398-a8e4-02d6fd1e84f5)
+![image](https://github.com/user-attachments/assets/716413fe-3bbc-41fc-ae5e-5b37a517f970)
 
 #### Consumir API externa
 Se ha implementado para la API externa un botón cuya funcionalidad es realizar un post en LinkedIn. Para ello, se obtiene la descripción de la review y se realiza un fetch a la api de openai. De esta manera, se pide a ChatGPT elaborar un post para LinkedIn y lo setea en la publicación.
