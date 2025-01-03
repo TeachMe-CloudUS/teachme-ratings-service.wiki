@@ -83,7 +83,7 @@ En el proyecto de frontend `\src\constant\routes.ts` se encuentran declaradas to
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
-![image4](https://github.com/user-attachments/assets/4206d188-286e-4b71-917f-f2a2b317be88)
+![image4](https://github.com/user-attachments/assets/9208715e-a3de-4e72-919b-759cd779ac22)
 
 #### Pruebas de interfaz de usuario
 Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Rating.test.ts`.
