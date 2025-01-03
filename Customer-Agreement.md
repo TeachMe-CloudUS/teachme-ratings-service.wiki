@@ -152,6 +152,8 @@ Nuestro plan de precios abarca tres posibles opciones con incremento de acceso a
 **Extra:**  
 Curso adicional: 2,99 €/usuario/mes.
 
+![image](https://github.com/user-attachments/assets/65b89238-fd63-4654-b33b-2115d6fcbded)
+
 ---
 
 # Acuerdo de nivel de servicio (SLA)
