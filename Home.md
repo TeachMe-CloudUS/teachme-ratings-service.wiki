@@ -1,3 +1,5 @@
+# Rating-service
+
 ## Descripción
 El microservicio de Rating se encarga de gestionar las valoraciones que los usuarios pueden dejar sobre los cursos que han completado en la plataforma. Su principal función es permitir a los usuarios calificar los cursos con una puntuación y añadir un comentario. Estos datos son utilizados para generar un promedio de valoración para cada curso, lo cual ayuda a otros usuarios a tomar decisiones informadas al elegir qué curso realizar.
 
