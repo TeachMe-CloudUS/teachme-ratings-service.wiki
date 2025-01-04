@@ -26,7 +26,7 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
 
 #### Detalles adicionales:
 1. **Autenticación**: 
-   - La API debe tener un mecanismo de autenticación utilizando un token verificado a través del API Gateway. Con este token, se extrae el `userId` gracias al método `extractUserId(String token)` ubicado en `\src\main\java\com\mongodb\starter\student\UserService.java`. Esto asegura que el usuario que realiza las operaciones PUT, POST o DELETE es el propietario del rating.
+   - La API tiene un mecanismo de autenticación utilizando un token verificado a través del API Gateway. Con este token, se extrae el `userId` gracias al método `extractUserId(String token)` ubicado en `\src\main\java\com\mongodb\starter\student\UserService.java`. Esto se utiliza para asegurar que el usuario que realiza las operaciones PUT, POST o DELETE es el propietario del rating.
 
 2. **Frontend**: 
    - Debe tener un frontend que permita realizar todas las operaciones de la API. Esto se evidencia en el video de demostración.
