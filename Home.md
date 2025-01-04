@@ -63,8 +63,8 @@ Se ha implementado un sistema CRUD completo, que permite gestionar las valoracio
     Para las pruebas de componente se han creado clases de pruebas unitarias en:
 * `\src\test\java\com\mongodb\starter\rating\RatingControllerUnitaryTest.java`
 * `\src\test\java\com\mongodb\starter\rating\RatingServiceUnitaryTest.java`
-* `\src\test\java\com\mongodb\starter\rating\RatingValidatorTest.java`
-donde se definen diferentes métodos para testear el funcionamiento de las clases implementadas en diversos casos, tanto positivos como negativos.
+* `\src\test\java\com\mongodb\starter\rating\RatingValidatorTest.java`  
+En estos se definen diferentes métodos para testear el funcionamiento de las clases implementadas en diversos casos, tanto positivos como negativos.
 
 11. **Pruebas de integración con la base de datos**:
     Para las pruebas de integración se han creado clases en:
