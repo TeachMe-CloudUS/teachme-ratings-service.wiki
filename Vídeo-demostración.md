@@ -1,0 +1,1 @@
+Aquí se muestra un vídeo demostración de las funcionalidades del microservicio de rating
