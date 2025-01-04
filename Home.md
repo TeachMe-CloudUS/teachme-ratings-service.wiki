@@ -71,8 +71,8 @@ En estos se definen diferentes métodos para testear el funcionamiento de las cl
 * `\src\test\java\com\mongodb\starter\rating\RatingControllerIntegrationTest.java`
 * `\src\test\java\com\mongodb\starter\rating\RatingServiceIntegrationTest.java`
 * `\src\test\java\com\mongodb\starter\rating\RatingFToggleTest.java`
-* `\src\test\java\com\mongodb\starter\rating\RatingThrottlerTest.java`
-donde se definen diferentes métodos para testear el funcionamiento de las clases implementadas en diversos casos, tanto positivos como negativos.
+* `\src\test\java\com\mongodb\starter\rating\RatingThrottlerTest.java`  
+En estos se definen diferentes métodos para testear el funcionamiento de las clases implementadas en diversos casos, tanto positivos como negativos.
 
 
 ### Características avanzadas y evidencias:
