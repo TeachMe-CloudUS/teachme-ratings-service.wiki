@@ -1,1 +1,2 @@
-Aquí se muestra un vídeo demostración de las funcionalidades del microservicio de rating: https://www.dropbox.com/scl/fi/d153ivf171dmtujcrg1oj/v-deo-teachme5.mp4?rlkey=af05b63kduksnc91jdt5ifzeu&st=woxwl1x0&dl=0
+En el siguiente enlace se muestra un vídeo demostración de las funcionalidades del microservicio de rating:  
+https://www.dropbox.com/scl/fi/d153ivf171dmtujcrg1oj/v-deo-teachme5.mp4?rlkey=af05b63kduksnc91jdt5ifzeu&st=woxwl1x0&dl=0
