@@ -36,9 +36,10 @@ TeachMe se reserva el derecho de modificar estos términos y condiciones en cual
 
 ## Términos y objetivos
 
-Los usuarios son personas que buscan conectar con profesores. Los proveedores de servicios (a partir de ahora profesores) son profesionales que ofrecen sus servicios a través de nuestra plataforma. La aceptación de un profesor en nuestra plataforma no implica la recomendación o validación de sus calificaciones por parte de TeachMe.
+Los usuarios son personas que buscan aprender nuevas habilidades a través de los cursos proporcionados en la plataforma TeachMe. Todo el contenido proporcionado por la plataforma TeachMe, pertenece a este mismo.  
 
-TeachMe actúa únicamente como plataforma para conectar a usuarios con profesores. No somos responsables de las acciones, comportamientos, calidad del servicio o cualquier otro aspecto relacionado con los encuentros entre usuarios y profesores.
+TeachMe actúa como una plataforma para conectar a usuarios que buscan aprender cualidades de alto valor con estas mismas. No somos responsables de las acciones o comportamientos realizados por las personas de los cursos, ellas son las dueñas y responsables de sus acciones.
+
 
 ---
 
@@ -57,7 +58,7 @@ La página web recopila información cuando la descargas y la utilizas. Esta inf
 
 El Proveedor de Servicios puede utilizar la información que proporcionas para contactarte de vez en cuando para brindarte información importante, avisos necesarios y promociones de marketing.
 
-Para una mejor experiencia, mientras utilizas la página web, el Proveedor de Servicios puede requerir que nos proporciones cierta información personal identificable, incluyendo pero no limitándose a correo electrónico, DNI, edad, población, rama de estudio, formación, experiencia. La información que el Proveedor de Servicios solicita será retenida por ellos y utilizada según se describe en esta política de privacidad.
+Para una mejor experiencia, mientras utilizas la página web, el Proveedor de Servicios puede requerir que nos proporciones cierta información personal identificable, incluyendo pero no limitándose a correo electrónico, país, idioma, número de teléfono, nombre y apellido. La información que el Proveedor de Servicios solicita será retenida por ellos y utilizada según se describe en esta política de privacidad.
 
 El Proveedor de Servicios puede revelar Información Proporcionada por el Usuario y Recopilada Automáticamente:
 
@@ -93,7 +94,7 @@ El Proveedor de Servicios se preocupa por salvaguardar la confidencialidad de tu
 
 Esta Política de Privacidad puede ser actualizada de vez en cuando por cualquier motivo. El Proveedor de Servicios le notificará cualquier cambio en la Política de Privacidad actualizando esta página con la nueva Política de Privacidad. Se le aconseja consultar esta Política de Privacidad regularmente por cualquier cambio, ya que el uso continuado se considera aprobación de todos los cambios.
 
-Esta política de privacidad es efectiva a partir del 16 de marzo de 2024.
+Esta política de privacidad es efectiva a partir del 1 de enero de 2025. 
 
 ---
 
