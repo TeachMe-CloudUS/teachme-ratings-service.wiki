@@ -9,7 +9,7 @@ El Rating-service incluye las siguientes funcionalidades:
 - **Actualización de valoraciones**: Un usuario puede editar una valoración que ya ha realizado si desea cambiar la puntuación o el comentario asociado.
 - **Eliminación de valoraciones**: Si un usuario decide eliminar su valoración de un curso, el servicio lo permite.
 - **Consulta de valoraciones**: Permite recuperar todas las valoraciones asociadas a un curso o las realizadas por un usuario específico. También se pueden calcular y mostrar estadísticas como el promedio de puntuaciones para un curso.
-- **Compartir en LinkedIn**: Permite compartir la valoración en la plataforma de LinkedIn. El servicio hace uso de la descripción para redactar un POST elaborado por una IA.
+- **Compartir en LinkedIn**: Permite compartir la valoración en la plataforma de LinkedIn. El servicio hace uso de la descripción para redactar un publicación elaborada por una IA.
 
 El microservicio se conecta con otros módulos de la aplicación mediante un sistema de comunicación síncrono mediante consultas de API REST y está diseñado para integrarse en la arquitectura general de TeachMe, contribuyendo a la experiencia del usuario al proporcionar información relevante y confiable sobre la calidad de los cursos.
 
