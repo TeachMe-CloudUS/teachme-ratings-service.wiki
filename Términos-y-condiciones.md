@@ -1,8 +1,6 @@
 Universidad de Sevilla  
 Escuela Técnica Superior de Ingeniería Informática
 
-![LogotipoDescripción generada automáticamente][image1]
-
 **Términos y Condiciones**
 
 Máster en Ingeniería del Software: Cloud, Datos y Gestión TI  
