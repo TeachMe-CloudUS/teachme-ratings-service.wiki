@@ -83,9 +83,9 @@ En el proyecto de frontend, en el archivo situado en la dirección `\src\constan
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/64192c04-400f-4135-8183-92c9c4e70014" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/64192c04-400f-4135-8183-92c9c4e70014" />
 
-<img width="430" alt="image" src="https://github.com/user-attachments/assets/b8308e5c-6933-4481-978a-402a0731dd0b" />
+<img width="380" alt="image" src="https://github.com/user-attachments/assets/b8308e5c-6933-4481-978a-402a0731dd0b" />
 
 #### Pruebas de interfaz de usuario
 Las pruebas de interfaz de usuario se han realizado mediante la herramienta Selenium. Se puede comprobar en `\src\tests\Rating.test.ts`.
