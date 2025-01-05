@@ -83,7 +83,7 @@ En el proyecto de frontend, en el archivo situado en la dirección `\src\constan
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
-<img width="490" alt="image" src="https://github.com/user-attachments/assets/2f5d17c1-b3d9-4cc9-93e3-08c6538a0b38" />
+<img width="530" alt="image" src="https://github.com/user-attachments/assets/2f5d17c1-b3d9-4cc9-93e3-08c6538a0b38" />
 
 <img width="380" alt="image" src="https://github.com/user-attachments/assets/b8308e5c-6933-4481-978a-402a0731dd0b" />
 
