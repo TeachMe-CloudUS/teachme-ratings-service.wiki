@@ -119,7 +119,7 @@ Como se puede ver en la figura adjunta, las pruebas realizadas con la librería 
 
 
 #### Swagger
-Para completar este punto se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `\src\main\java\com\mongodb\starter\configuration.OpenApiConfiguration.java`. Además, para que registre las diferentes APIs, se añade al `ratingController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
+Para completar este punto se ha utilizado la API de Swagger desde el backend. Puede encontrarse su configuración en: `\src\main\java\com\mongodb\starter\configuration.OpenApiConfiguration.java`. Además, para que registre las diferentes APIs, se añade al `RatingController.java` el `@Tag()` de `io.swagger.v3.oas.annotations.tags.Tag`.
 
 En el frontend se encuentra la llamada en `\src\pages\Swagger.tsx`. Asimismo, es accesible desde el botón agregado en frontend, visualizándose de la siguiente manera:
 
