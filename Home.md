@@ -83,7 +83,7 @@ En el proyecto de frontend `\src\constant\routes.ts` se encuentran declaradas to
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/b0cb211c-5ace-4182-9c7a-8071c621ebbc" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/b0cb211c-5ace-4182-9c7a-8071c621ebbc" />
 
 <img width="430" alt="image" src="https://github.com/user-attachments/assets/79dba46c-c5b4-4a81-a3d4-cc6b2f3b0e38" />
 
