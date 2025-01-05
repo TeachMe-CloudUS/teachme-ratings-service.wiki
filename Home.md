@@ -77,7 +77,7 @@ En estos se definen diferentes métodos para testear el funcionamiento de las cl
 
 ### Características avanzadas y evidencias:
 #### Frontend con rutas y navegación
-En el proyecto de frontend `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `courses/:id/ratings` que te redirige al listado de todos los ratings de un curso.
+En el proyecto de frontend, en el archivo situado en la dirección `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `courses/:id/ratings` que te redirige al listado de todos los ratings de un curso.
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/e89788a3-7952-45a0-8d63-d442863e0a57" />
 
