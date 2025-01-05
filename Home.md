@@ -79,11 +79,11 @@ En estos se definen diferentes métodos para testear el funcionamiento de las cl
 #### Frontend con rutas y navegación
 En el proyecto de frontend, en el archivo situado en la dirección `\src\constant\routes.ts` se encuentran declaradas todas las rutas. En concreto, se encuentra la ruta `courses/:id/ratings` que te redirige al listado de todos los ratings de un curso.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/64192c04-400f-4135-8183-92c9c4e70014" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/64192c04-400f-4135-8183-92c9c4e70014" />
 
 Así mismo, a través de courses existe un botón que redirige a dicho listado.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2f5d17c1-b3d9-4cc9-93e3-08c6538a0b38" />
+<img width="460" alt="image" src="https://github.com/user-attachments/assets/2f5d17c1-b3d9-4cc9-93e3-08c6538a0b38" />
 
 <img width="380" alt="image" src="https://github.com/user-attachments/assets/b8308e5c-6933-4481-978a-402a0731dd0b" />
 
