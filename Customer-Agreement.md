@@ -59,6 +59,7 @@ La página web recopila información cuando la utilizas. Esta información puede
 - La fecha y hora de tu visita, el tiempo que pasas en esas páginas.
 - El tiempo que pasas en la página web.
 - El sistema operativo que utilizas en tu dispositivo móvil.
+
 ... y más.
 
 El Proveedor de Servicios puede utilizar la información que proporcionas para contactarte de vez en cuando para brindarte información importante, avisos necesarios y promociones de marketing.
