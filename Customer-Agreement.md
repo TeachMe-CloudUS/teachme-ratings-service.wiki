@@ -136,7 +136,7 @@ Nuestro plan de precios abarca tres posibles opciones con incremento de acceso a
 
 #### Básico
 - Acceso a 1 curso.
-- Límite de 1 acceso diario.
+- Límite de 1 acceso semanal.
 - Prioridad de soporte: baja.
 - Filtros para categorías de cursos.
 - Acceso a cursos iniciales.
