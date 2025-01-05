@@ -1,16 +1,18 @@
-## Universidad de Sevilla
-
-**Escuela Técnica Superior de Ingeniería Informática**  
 Máster en Ingeniería del Software: Cloud, Datos y Gestión TI  
 Fundamentos de Ingeniería del Software para Cloud  
-Curso 2024 – 2025  
+Curso 2024 – 2025
 
-**Fecha Versión:**  
-09/11/2024 v1r1  
+|   Fecha  |   Versión  |
+| :---- | :---- |
+|  09/11/2024  |    v1r1  |
+|  03/01/2024  |    v2r1  |
 
-**Autores por orden alfabético:**  
-- **Molina Torres, Daniel** - danmoltor@alum.us.es  
-- **Pérez Romero, Lucía** - lucperrom1@alum.us.es  
+| Autores por orden alfabético  | Correo  |
+| :---- | :---- |
+| García Ruiz, Juan Antonio | juagarrui6@alum.us.es |
+| Contreras-Cervantes Santos, José María   |  josconsan1@alum.us.es |
+| Molina Torres, Daniel | danmoltor@alum.us.es |
+| Pérez Romero, Lucía   |  lucperrom1@alum.us.es |
 
 ---
 
@@ -28,7 +30,7 @@ Estos términos de uso se regirán e interpretarán de acuerdo con las leyes de 
 
 Al acceder y utilizar TeachMe, usted acepta y está de acuerdo en quedar vinculado por los términos y condiciones de uso aquí presentados. Si no está de acuerdo con estos términos, no debe acceder ni usar TeachMe.
 
-Usted se compromete a usar TeachMe únicamente con fines legales y de una manera que no infrinja los derechos de, restrinja o inhiba el uso y disfrute de la página web por parte de cualquier tercero.
+Usted se compromete a usar TeachMe únicamente con fines legales y de una manera que no infrinja los derechos quee, restrinja o inhiba el uso y disfrute de la página web por parte de cualquier tercero.
 
 TeachMe se reserva el derecho de modificar estos términos y condiciones en cualquier momento. El uso continuado de la página web después de dichas modificaciones constituirá su aceptación de los nuevos términos.
 
@@ -36,10 +38,9 @@ TeachMe se reserva el derecho de modificar estos términos y condiciones en cual
 
 ## Términos y objetivos
 
-Los usuarios son personas que buscan aprender nuevas habilidades a través de los cursos proporcionados en la plataforma TeachMe. Todo el contenido proporcionado por la plataforma TeachMe, pertenece a este mismo.  
+Los usuarios son personas que buscan aprender nuevas habilidades a través de los cursos proporcionados en la plataforma TeachMe. Todo el contenido proporcionado por la plataforma TeachMe, pertenece a este mismo.
 
-TeachMe actúa como una plataforma para conectar a usuarios que buscan aprender cualidades de alto valor con estas mismas. No somos responsables de las acciones o comportamientos realizados por las personas de los cursos, ellas son las dueñas y responsables de sus acciones.
-
+TeachMe actúa como una plataforma para enseñar a personas que buscan aprender cualidades de alto valor. No somos responsables de las acciones o comportamientos realizados por las personas de los cursos, ellas son las dueñas y responsables de sus acciones.
 
 ---
 
@@ -49,12 +50,13 @@ Esta política de privacidad se aplica a la página web TeachMe para dispositivo
 
 ### Recopilación y uso de la información
 
-La página web recopila información cuando la descargas y la utilizas. Esta información puede incluir datos como:
+La página web recopila información cuando la utilizas. Esta información puede incluir datos como:
 
 - La dirección de Protocolo de Internet de tu dispositivo (por ejemplo, dirección IP).
 - La fecha y hora de tu visita, el tiempo que pasas en esas páginas.
 - El tiempo que pasas en la página web.
 - El sistema operativo que utilizas en tu dispositivo móvil.
+... y más.
 
 El Proveedor de Servicios puede utilizar la información que proporcionas para contactarte de vez en cuando para brindarte información importante, avisos necesarios y promociones de marketing.
 
@@ -68,7 +70,9 @@ El Proveedor de Servicios puede revelar Información Proporcionada por el Usuari
 
 ### Derechos de Cancelación de Suscripción
 
-La detención de toda la recopilación de información por parte de la página web puede realizarse de manera sencilla eliminando la cuenta.
+Los usuarios tienen el derecho de cancelar su suscripción y detener la recopilación de información personal en cualquier momento mediante la eliminación de su cuenta. Para proceder, deberán enviar un correo a TeachMe09@gmail.com.
+Una vez completado este proceso, toda la información recopilada activamente cesará de inmediato. Sin embargo, ciertos datos podrán ser retenidos por el tiempo necesario para cumplir con obligaciones legales, resolver disputas o hacer cumplir los términos del acuerdo, conforme a lo establecido en nuestra Política de Privacidad.
+
 
 ### Política de Retención de Datos
 
@@ -161,11 +165,15 @@ Curso adicional: 2,99 €/usuario/mes.
 
 ## Introducción
 
-Este Acuerdo de Nivel de Servicio ("SLA") entre TeachMe ("Proveedor de Servicio") y quienes usan el servicio (usuarios y profesores) establece el marco de los servicios proporcionados y los niveles de servicio esperados dentro de TeachMe.
+Este Acuerdo de Nivel de Servicio ("SLA") entre TeachMe ("Proveedor de Servicio") y los usuarios del servicio define los términos y condiciones bajo los cuales se prestarán los servicios y los niveles de servicio esperados dentro de TeachMe.
 
 ## Descripción del servicio
 
-TeachMe ofrece una plataforma en línea que facilita la conexión entre individuos que buscan proveedores de servicios profesionales en educación. Los servicios incluyen las ramas de estudio que ofrezcan los profesionales siempre relacionado con la ayuda y asistencia a las personas que tienen dificultades en este ámbito.
+TeachMe ofrece una plataforma en línea que facilita la conexión entre individuos que buscan mejorar su educación y conocimientos a través de cursos proporcionados por TeachMe. Los servicios abarcan:
+
+* **Cursos en línea:** Acceso a contenido educativo desarrollado por TeachMe.
+* **Foro de asistencia:** Permite a los usuarios compartir problemas o inquietudes relacionados con los cursos.
+* **Sistemas de valoración y reseñas:** Permiten a los usuarios evaluar y proporcionar comentarios sobre los cursos, mejorando así la experiencia general de los usuarios.
 
 ## Compromisos de Nivel de Servicio
 
@@ -175,35 +183,43 @@ El Proveedor de Servicio se compromete a asegurar una disponibilidad del 99% del
 
 ### Soporte Técnico
 
-El soporte técnico está disponible vía email TeachMe09@gmail.com las 24 horas, respondiendo a las solicitudes en un plazo máximo de 8 horas en días laborables y de 12 en fines de semana y festivos.
+El soporte técnico estará disponible las 24 horas del día a través del correo electrónico TeachMe09@gmail.com. Las solicitudes serán atendidas en el siguiente plazo máximo:
+
+* **Días hábiles:** Respuesta en un plazo máximo de 24 horas.
+* **Fines de semana y festivos:** Respuesta en un plazo máximo de 48 horas.
 
 ### Calidad del Servicio
 
-El Proveedor de Servicio garantiza que todos los profesionales listados son personas reales, sus credenciales aportadas son las aquí mostradas y los comentarios y valoraciones sobre ellos dentro de la plataforma son creados por otros usuarios, aunque la selección final y el acuerdo para recibir servicios es responsabilidad exclusiva del Cliente.
+El Proveedor de Servicio garantiza que todos los cursos ofrecidos han sido revisados y validados por trabajadores cualificados, quienes poseen la experiencia y credibilidad necesarias. No obstante, la responsabilidad final del uso de los servicios recae exclusivamente en el Cliente.
 
 ### Medición del Servicio
 
-Los niveles de servicio serán medidos y reportados mensualmente por el Proveedor de Servicio mediante reportes de TeachMe. Los informes incluirán información sobre la disponibilidad del servicio, rendimiento del soporte técnico y cualquier incidente relevante.
+Los niveles de servicio se medirán y reportarán mensualmente por TeachMe. Los informes incluirán:
+* Disponibilidad del servicio
+* Rendimiento del soporte técnico
+* Cualquier incidente relevante
 
 ### Compensaciones
 
-En caso de que el Proveedor de Servicio no cumpla con los compromisos de nivel de servicio especificados, el Cliente será elegible para extensiones de suscripción gratuitas, descuentos, etc. Las solicitudes de compensación deben ser presentadas dentro de las 72 horas después de haber experimentado el problema.
+En caso de que TeachMe no cumpla con los niveles de servicio especificados, el Cliente será elegible para compensaciones como extensiones gratuitas de suscripción o descuentos. Las solicitudes de compensación deben ser enviadas dentro de las 72 horas siguientes al incidente
 
 ---
 
 ### Exclusiones
 
-Este SLA no aplica en circunstancias que estén fuera del control del Proveedor de Servicio, incluyendo, sin limitación, casos de fuerza mayor, acciones de terceros que no sean contratistas del Proveedor de Servicio, o uso indebido de la página web por parte del Cliente.
+Este SLA no se aplica a situaciones fuera del control del Proveedor de Servicio, como:
+* Fuerza mayor
+* Acciones de terceros ajenos al Proveedor
+* Uso indebido del servicio por parte del Cliente
 
 ---
 
 ### Modificaciones al SLA
 
-El Proveedor de Servicio se reserva el derecho de modificar los términos de este SLA notificando al Cliente con 7 días de anticipación. La continuación del uso del servicio después de dichas modificaciones constituirá la aceptación de los nuevos términos por parte del Cliente.
+TeachMe se reserva el derecho de modificar los términos de este SLA notificando al Cliente con una antelación mínima de 7 días. El uso continuado del servicio después de las modificaciones se considerará como aceptación de los nuevos términos.
 
 ---
 
 ## Jurisdicción y Ley Aplicable
 
-Este SLA se rige e interpreta de acuerdo con las leyes de España, sin dar efecto a los principios de conflictos de leyes.
-
+Este SLA se rige e interpreta de acuerdo con las leyes de España, sin aplicación de principios de conflicto de leyes.
